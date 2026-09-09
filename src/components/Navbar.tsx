@@ -65,17 +65,18 @@ const Navbar = () => {
       className={cn(
         'absolute top-7.5 left-1/2 z-50 mx-auto flex',
         'w-[calc(100vw-2rem)] max-w-80 -translate-x-1/2 flex-col overflow-hidden',
+        'max-[490px]:w-[calc(100vw-9.75rem)] max-[490px]:max-w-none max-[490px]:px-3',
         'rounded-[20px] bg-nav-bg px-4 py-3',
         'transition-[height,border-radius] duration-500 ease',
         isOpen ? 'h-68' : 'h-15'
       )}
     >
-      <div className='flex items-center justify-between'>
-        <p className='text-title-22 font-semibold text-cream'>{t('owner')}</p>
+      <div className='flex min-w-0 items-center justify-between gap-2'>
+        <p className='truncate text-title-22 font-semibold text-cream max-[490px]:text-body-16'>{t('owner')}</p>
 
         <Button
           type='button'
-          className={cn('relative h-9 w-11 rounded-[8px]', 'bg-cream px-3 py-2 text-black', 'hover:bg-cream')}
+          className={cn('relative h-9 w-11 shrink-0 rounded-[8px]', 'bg-cream px-3 py-2 text-black', 'hover:bg-cream')}
           onClick={handleToggle}
           aria-label={isOpen ? 'Close navigation' : 'Open navigation'}
           aria-expanded={isOpen}
