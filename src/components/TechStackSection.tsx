@@ -6,6 +6,8 @@ import SectionWrapper from './common/SectionWrapper'
 const TECH_STACK_ITEMS = [
   'languages',
   'frontendFrameworks',
+  'frontendArchitecture',
+  'tablesAndForms',
   'mobile',
   'uiStyling',
   'stateManagement',

@@ -67,6 +67,14 @@
       "title": "Frontend",
       "description": "React.js · Next.js · Vue · Svelte"
     },
+    "frontendArchitecture": {
+      "title": "Frontend Architecture",
+      "description": "Micro-frontends · Nx monorepos · Reusable React components"
+    },
+    "tablesAndForms": {
+      "title": "Data Tables & Forms",
+      "description": "Filtering · Pagination · Form validation"
+    },
     "mobile": {
       "title": "Mobile",
       "description": "Flutter · Dart"
@@ -81,7 +89,7 @@
     },
     "apiIntegration": {
       "title": "API Integration",
-      "description": "RESTful API · API Integration · Data-driven UI"
+      "description": "REST APIs · Data-driven UI · Loading, empty and error states"
     },
     "localizationAuth": {
       "title": "Localization & Auth",

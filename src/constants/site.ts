@@ -4,6 +4,9 @@ export const SITE_META = {
   name: 'Dang Viet Hoang Portfolio',
   author: 'Dang Viet Hoang',
   email: 'rendersignal1@gmail.com',
+  phone: '+84 972 045 499',
+  github: 'https://github.com/Ryan666v',
+  linkedin: 'https://www.linkedin.com/in/ryan666v/',
   role: 'Frontend Developer',
   description:
     'Portfolio of Dang Viet Hoang, a Frontend Developer focused on React.js, Next.js, TypeScript, Flutter, responsive UI, RESTful API integration, and performance optimization.',

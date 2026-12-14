@@ -67,6 +67,14 @@
       "title": "Frontend",
       "description": "React.js · Next.js · Vue · Svelte"
     },
+    "frontendArchitecture": {
+      "title": "Kiến trúc frontend",
+      "description": "Micro-frontend · Monorepo với Nx · Component React dùng chung"
+    },
+    "tablesAndForms": {
+      "title": "Bảng dữ liệu và biểu mẫu",
+      "description": "Lọc dữ liệu · Phân trang · Kiểm tra dữ liệu đầu vào"
+    },
     "mobile": {
       "title": "Mobile",
       "description": "Flutter · Dart"
@@ -81,7 +89,7 @@
     },
     "apiIntegration": {
       "title": "Tích hợp API",
-      "description": "RESTful API · Axios · React Query"
+      "description": "REST API · Axios · React Query · Xử lý trạng thái đang tải, không có dữ liệu và lỗi"
     },
     "localizationAuth": {
       "title": "Đa ngôn ngữ & Xác thực",

@@ -3,6 +3,7 @@ import type { MouseEvent } from 'react'
 import { NavLink } from 'react-router'
 import { NAV_ITEMS } from '~/constants/app.nav'
 import type { AppPath } from '~/constants/app.paths'
+import { SITE_META } from '~/constants/site'
 import { cn, scrollToHomeHashSection } from '~/lib/utils'
 import { useScreenSize } from '~/hooks/useScreenSize'
 const NAME = 'RYAN'
@@ -42,9 +43,22 @@ const Footer = () => {
               ))}
             </div>
           </div>
-          <div className='flex flex-col gap-5 items-start max-w-75'>
+          <div className='flex min-w-0 max-w-75 flex-col items-start gap-5'>
             <p className='text-heading-4 text-cream font-bold'>{t('nav.contact')}</p>
-            <p className='text-body-18 text-cream'>{t('footer.email')}</p>
+            <address className='flex max-w-full flex-col items-start gap-2.5 text-body-18 text-cream not-italic [&_a:hover]:underline [&_a]:underline-offset-4'>
+              <a className='wrap-anywhere' href={`mailto:${SITE_META.email}`}>
+                {t('footer.email')}
+              </a>
+              <a href={`tel:${SITE_META.phone.replaceAll(' ', '')}`}>{SITE_META.phone}</a>
+              <div className='flex flex-wrap gap-5'>
+                <a href={SITE_META.github} target='_blank' rel='noopener noreferrer'>
+                  GitHub
+                </a>
+                <a href={SITE_META.linkedin} target='_blank' rel='noopener noreferrer'>
+                  LinkedIn
+                </a>
+              </div>
+            </address>
           </div>
         </div>
       </div>
